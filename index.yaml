@@ -13052,6 +13052,51 @@ entries:
           name: traefik
     apiVersion: v2
     appVersion: 6.2.0
+    created: "2026-12-08T21:26:58.969614784Z"
+    description: Multi-user Jupyter installation
+    digest: cc86840478b8cafe3067e60997a91343d93319e2b7a4d57aada576313fa6aa2a
+    home: https://z2jh.jupyter.org
+    icon: https://hub.jupyter.org/helm-chart/images/hublogo.svg
+    keywords:
+    - jupyter
+    - jupyterhub
+    - z2jh
+    kubeVersion: '>=1.32.0-0'
+    maintainers:
+    - email: erik@sundellopensource.se
+      name: Erik Sundell
+    - name: Simon Li
+      url: https://github.com/manics/
+    name: jupyterhub
+    sources:
+    - https://github.com/jupyterhub/zero-to-jupyterhub-k8s
+    urls:
+    - https://jupyterhub.github.io/helm-chart/jupyterhub-5.0.0-0.dev.git.7642.haa7c046b.tgz
+    version: 5.0.0-0.dev.git.7642.haa7c046b
+  - annotations:
+      artifacthub.io/images: |
+        - image: quay.io/jupyterhub/configurable-http-proxy:5.4.0
+          name: configurable-http-proxy
+        - image: quay.io/jupyterhub/k8s-hub:5.0.0-0.dev.git.7633.h11834021
+          name: k8s-hub
+        - image: quay.io/jupyterhub/k8s-image-awaiter:5.0.0-0.dev.git.7286.h37dca7b4
+          name: k8s-image-awaiter
+        - image: quay.io/jupyterhub/k8s-network-tools:5.0.0-0.dev.git.7286.h37dca7b4
+          name: k8s-network-tools
+        - image: quay.io/jupyterhub/k8s-secret-sync:5.0.0-0.dev.git.7600.hb57396c1
+          name: k8s-secret-sync
+        - image: quay.io/jupyterhub/k8s-singleuser-sample:5.0.0-0.dev.git.7633.hbac38322
+          name: k8s-singleuser-sample
+        - image: registry.k8s.io/kube-scheduler:v1.35.11
+          name: kube-scheduler
+        - image: registry.k8s.io/pause:3.10.2
+          name: pause
+        - image: registry.k8s.io/pause:3.10.2
+          name: pause
+        - image: traefik:v3.8.0
+          name: traefik
+    apiVersion: v2
+    appVersion: 6.2.0
     created: "2026-12-08T21:26:22.766306817Z"
     description: Multi-user Jupyter installation
     digest: 10e75a546aed567209ed906da00e0c4f7ce39cb261b30a73b6945d901219a892
@@ -62050,4 +62095,4 @@ entries:
     urls:
     - https://jupyterhub.github.io/helm-chart/pebble-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-08T21:26:22.762870185Z"
+generated: "2026-12-08T21:26:58.966203118Z"
